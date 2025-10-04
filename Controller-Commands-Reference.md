@@ -1,5 +1,3 @@
-### This page explains what the RAT controller commands are, how to use them, and what they're for.
-
 # Controller Command Reference
 
 A quick guide to managing and interacting with agents.
