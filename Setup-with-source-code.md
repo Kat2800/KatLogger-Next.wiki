@@ -5,7 +5,7 @@
 * **Python (Windows embeddable package)** – 32-bit version recommended
 * **KatLogger source code**
 * **USB stick** – at least 8 GB recommended
-* **USB Autorun Creator** – [[Download here](https://en.softonic.com/download/usb-autorun-creator/windows/post-download?dt=internalDownload)](https://en.softonic.com/download/usb-autorun-creator/windows/post-download?dt=internalDownload)
+* **USB Autorun Creator** – [[Download here](https://en.softonic.com/download/usb-autorun-creator/windows/post-download?dt=internalDownload)]
 
 ---
 
