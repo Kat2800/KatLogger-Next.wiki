@@ -1,14 +1,45 @@
 ### This page explains what the RAT controller commands are, how to use them, and what they're for.
 
-*agent {id1} {id2} ...*  <br>
-    Select agents by ID (or 'all' for all)<br>
-*list*<br>
-    List available agents<br>
-*katlogger*<br>               
-   Start continuous logging from selected agents<br>
-*raw command*<br>       
-    Send raw command to selected agents (example: raw start program.exe)<br>
-*help*<br>                    
-    Show a menu where you can see all commands<br>
-*exit* or *quit*<br>             
-    Exit the controller<br>
+# Controller Command Reference
+
+A quick guide to managing and interacting with agents.
+
+---
+
+## 🔹 Agent Selection
+| Command | Description |
+|---------|-------------|
+| `agent {id1} {id2} ...` | Select specific agents by ID. Use `all` to select all agents. |
+  
+---
+
+## 🔹 Agent Management
+| Command | Description |
+|---------|-------------|
+| `list` | Display a list of all available agents. |
+
+---
+
+## 🔹 Logging
+| Command | Description |
+|---------|-------------|
+| `katlogger` | Start continuous logging from the currently selected agents. |
+
+---
+
+## 🔹 Commands
+| Command | Description |
+|---------|-------------|
+| `raw {command}` | Send a raw command to selected agents. <br> **Example:** `raw start program.exe` |
+
+---
+
+## 🔹 Help & Exit
+| Command | Description |
+|---------|-------------|
+| `help` | Show a menu with all available commands. |
+| `exit` or `quit` | Exit the controller. |
+
+---
+
+*Tip:* Always check which agents are selected before running commands to avoid unintended actions.
